@@ -19,13 +19,13 @@ repository = "https://github.com/kaspanet/silverscript"
 rust-version = "1.95.0"
 
 [workspace.dependencies]
-kaspa-consensus-core = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-consensus = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-addresses = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-hashes = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-muhash = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-txscript = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
-kaspa-txscript-errors = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "db206130e91064a22b4ddcee994f0c58d2b8a481" }
+kaspa-consensus-core = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-consensus = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-addresses = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-hashes = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-muhash = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-txscript = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
+kaspa-txscript-errors = { git = "https://github.com/kaspanet/rusty-kaspa", rev = "9fed92b01d82965735ad86ef3aef2475c3502a7c" }
 blake2b_simd = "1.0.2"
 blake3 = "1.8.5"
 faster-hex = "0.10"

@@ -67,7 +67,7 @@ pub(super) fn builtin_return(name: &str) -> Option<BuiltinReturn> {
         | "OpCovOutputCount"
         | "OpCovOutputIdx" => scalar(TypeBase::Int),
         "length" => scalar(TypeBase::Int),
-        "OpTxInputIsCoinbase" | "OpSphincs" | "checkSig" | "checkSigEcdsa" | "checkMsgSig" | "checkMsgSigEcdsa" => {
+        "OpTxInputIsCoinbase" | "OpSphincs" | "OpWotsC" | "checkSig" | "checkSigEcdsa" | "checkMsgSig" | "checkMsgSigEcdsa" => {
             scalar(TypeBase::Bool)
         }
         "blake2b"
@@ -168,6 +168,11 @@ pub(super) fn builtin_parameters(name: &str) -> Option<Vec<(&'static str, TypeRe
             ("msg_hash", byte_array(ArrayDim::Fixed(32))),
             ("public_key", byte_array(ArrayDim::Dynamic)),
             ("parameter_set", scalar(TypeBase::Int)),
+        ],
+        "OpWotsC" => vec![
+            ("signature", byte_array(ArrayDim::Fixed(1728))),
+            ("msg_hash", byte_array(ArrayDim::Fixed(32))),
+            ("public_key", byte_array(ArrayDim::Fixed(32))),
         ],
         "readInputState" => vec![("input_idx", scalar(TypeBase::Int))],
         "readInputStateWithTemplate" => vec![

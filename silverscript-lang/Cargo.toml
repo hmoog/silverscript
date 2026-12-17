@@ -38,4 +38,5 @@ kaspa-addresses.workspace = true
 kaspa-consensus.workspace = true
 kaspa-muhash.workspace = true
 sha2 = "0.10"
+slh-dsa = { version = "=0.2.0", default-features = false }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

@@ -68,6 +68,8 @@ fn opcode_builtin(name: &str) -> Option<u8> {
         "OpNum2Bin" => OpNum2Bin,
         "OpBin2Num" => OpBin2Num,
         "OpChainblockSeqCommit" => OpChainblockSeqCommit,
+        "OpSigHash" => OpSigHash,
+        "OpSphincs" => OpSphincs,
         _ => return None,
     })
 }

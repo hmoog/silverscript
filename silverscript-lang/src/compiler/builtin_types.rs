@@ -67,7 +67,9 @@ pub(super) fn builtin_return(name: &str) -> Option<BuiltinReturn> {
         | "OpCovOutputCount"
         | "OpCovOutputIdx" => scalar(TypeBase::Int),
         "length" => scalar(TypeBase::Int),
-        "OpTxInputIsCoinbase" | "checkSig" | "checkSigEcdsa" | "checkMsgSig" | "checkMsgSigEcdsa" => scalar(TypeBase::Bool),
+        "OpTxInputIsCoinbase" | "OpSphincs" | "checkSig" | "checkSigEcdsa" | "checkMsgSig" | "checkMsgSigEcdsa" => {
+            scalar(TypeBase::Bool)
+        }
         "blake2b"
         | "blake2bWithKey"
         | "blake3"
@@ -77,7 +79,8 @@ pub(super) fn builtin_return(name: &str) -> Option<BuiltinReturn> {
         | "OpOutpointTxId"
         | "OpChainblockSeqCommit"
         | "OpInputCovenantId"
-        | "OpOutputCovenantId" => byte_array(ArrayDim::Fixed(32)),
+        | "OpOutputCovenantId"
+        | "OpSigHash" => byte_array(ArrayDim::Fixed(32)),
         "OpTxSubnetId" => byte_array(ArrayDim::Fixed(20)),
         "OpTxInputSeq" => byte_array(ArrayDim::Fixed(8)),
         "OpTxPayloadSubstr" | "OpTxInputScriptSigSubstr" | "OpTxInputSpkSubstr" | "OpTxOutputSpkSubstr" | "OpNum2Bin" => {
@@ -159,6 +162,13 @@ pub(super) fn builtin_parameters(name: &str) -> Option<Vec<(&'static str, TypeRe
         "OpNum2Bin" => vec![("num", scalar(TypeBase::Int)), ("size", scalar(TypeBase::Int))],
         "OpBin2Num" => vec![("num", byte_array(ArrayDim::Dynamic))],
         "OpChainblockSeqCommit" => vec![("block", byte_array(ArrayDim::Fixed(32)))],
+        "OpSigHash" => vec![("hash_type", scalar(TypeBase::Byte))],
+        "OpSphincs" => vec![
+            ("signature", byte_array(ArrayDim::Dynamic)),
+            ("msg_hash", byte_array(ArrayDim::Fixed(32))),
+            ("public_key", byte_array(ArrayDim::Dynamic)),
+            ("parameter_set", scalar(TypeBase::Int)),
+        ],
         "readInputState" => vec![("input_idx", scalar(TypeBase::Int))],
         "readInputStateWithTemplate" => vec![
             ("input_idx", scalar(TypeBase::Int)),

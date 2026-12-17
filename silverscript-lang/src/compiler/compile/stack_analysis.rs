@@ -305,7 +305,8 @@ fn step(state: &mut Stack, instruction: &Instruction, at: &Location<'_>) -> Resu
                 | OpCovOutputCount
                 | OpChainblockSeqCommit
                 | OpOutputCovenantId
-                | OpOutputAuthorizingInput => (1, 1),
+                | OpOutputAuthorizingInput
+                | OpSigHash => (1, 1),
                 OpEqual | OpCat | OpAnd | OpOr | OpXor | OpAdd | OpSub | OpMul | OpDiv | OpMod | OpBoolAnd | OpBoolOr | OpNumEqual
                 | OpNumNotEqual | OpLessThan | OpGreaterThan | OpLessThanOrEqual | OpGreaterThanOrEqual | OpMin | OpMax
                 | OpBlake2bWithKey | OpBlake3WithKey | OpCheckSig | OpCheckSigECDSA | OpTxPayloadSubstr | OpAuthOutputIdx
@@ -317,6 +318,7 @@ fn step(state: &mut Stack, instruction: &Instruction, at: &Location<'_>) -> Resu
                 | OpTxOutputSpkSubstr
                 | OpCheckSigFromStack
                 | OpCheckSigFromStackECDSA => (3, 1),
+                OpSphincs => (4, 1),
                 OpTxVersion | OpTxInputCount | OpTxOutputCount | OpTxLockTime | OpTxSubnetId | OpTxGas | OpTxInputIndex
                 | OpTxPayloadLen => (0, 1),
                 _ => return Err(at.error(format!("unmodeled opcode 0x{op:02x}"))),

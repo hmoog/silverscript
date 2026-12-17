@@ -70,6 +70,7 @@ fn opcode_builtin(name: &str) -> Option<u8> {
         "OpChainblockSeqCommit" => OpChainblockSeqCommit,
         "OpSigHash" => OpSigHash,
         "OpSphincs" => OpSphincs,
+        "OpWotsC" => OpWotsC,
         _ => return None,
     })
 }

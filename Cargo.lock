@@ -1655,7 +1655,7 @@ dependencies = [
 [[package]]
 name = "kaspa-addresses"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "borsh",
  "js-sys",
@@ -1670,7 +1670,7 @@ dependencies = [
 [[package]]
 name = "kaspa-consensus"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "arc-swap",
  "async-channel",
@@ -1715,7 +1715,7 @@ dependencies = [
 [[package]]
 name = "kaspa-consensus-client"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "ahash",
  "borsh",
@@ -1746,7 +1746,7 @@ dependencies = [
 [[package]]
 name = "kaspa-consensus-core"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "arc-swap",
  "async-trait",
@@ -1783,7 +1783,7 @@ dependencies = [
 [[package]]
 name = "kaspa-consensus-notify"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "async-channel",
  "cfg-if",
@@ -1803,7 +1803,7 @@ dependencies = [
 [[package]]
 name = "kaspa-consensusmanager"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "duration-string",
  "futures",
@@ -1823,7 +1823,7 @@ dependencies = [
 [[package]]
 name = "kaspa-core"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "anyhow",
  "cfg-if",
@@ -1843,7 +1843,7 @@ dependencies = [
 [[package]]
 name = "kaspa-database"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "bincode",
  "enum-primitive-derive",
@@ -1867,7 +1867,7 @@ dependencies = [
 [[package]]
 name = "kaspa-hashes"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "blake2b_simd",
  "blake3",
@@ -1888,7 +1888,7 @@ dependencies = [
 [[package]]
 name = "kaspa-math"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "borsh",
  "faster-hex 0.9.0",
@@ -1908,7 +1908,7 @@ dependencies = [
 [[package]]
 name = "kaspa-merkle"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "kaspa-hashes",
 ]
@@ -1916,7 +1916,7 @@ dependencies = [
 [[package]]
 name = "kaspa-muhash"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "kaspa-hashes",
  "kaspa-math",
@@ -1927,7 +1927,7 @@ dependencies = [
 [[package]]
 name = "kaspa-notify"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "async-channel",
  "async-trait",
@@ -1959,7 +1959,7 @@ dependencies = [
 [[package]]
 name = "kaspa-pow"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "js-sys",
  "kaspa-consensus-client",
@@ -1986,7 +1986,7 @@ dependencies = [
 [[package]]
 name = "kaspa-seq-commit"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "kaspa-hashes",
  "kaspa-merkle",
@@ -1997,7 +1997,7 @@ dependencies = [
 [[package]]
 name = "kaspa-smt"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "blake3",
  "kaspa-hashes",
@@ -2008,7 +2008,7 @@ dependencies = [
 [[package]]
 name = "kaspa-smt-store"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "kaspa-consensus-core",
  "kaspa-core",
@@ -2028,7 +2028,7 @@ dependencies = [
 [[package]]
 name = "kaspa-txscript"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "ark-bn254",
  "ark-ec",
@@ -2073,7 +2073,7 @@ dependencies = [
 [[package]]
 name = "kaspa-txscript-errors"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "borsh",
  "kaspa-hashes",
@@ -2083,7 +2083,7 @@ dependencies = [
 [[package]]
 name = "kaspa-utils"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "async-channel",
  "borsh",
@@ -2109,7 +2109,7 @@ dependencies = [
 [[package]]
 name = "kaspa-wasm-core"
 version = "2.3.0"
-source = "git+https://github.com/kaspanet/rusty-kaspa?rev=db206130e91064a22b4ddcee994f0c58d2b8a481#db206130e91064a22b4ddcee994f0c58d2b8a481"
+source = "git+https://github.com/kaspanet/rusty-kaspa?rev=9fed92b01d82965735ad86ef3aef2475c3502a7c#9fed92b01d82965735ad86ef3aef2475c3502a7c"
 dependencies = [
  "faster-hex 0.9.0",
  "hexplay",

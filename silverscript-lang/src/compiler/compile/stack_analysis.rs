@@ -317,7 +317,8 @@ fn step(state: &mut Stack, instruction: &Instruction, at: &Location<'_>) -> Resu
                 | OpTxInputSpkSubstr
                 | OpTxOutputSpkSubstr
                 | OpCheckSigFromStack
-                | OpCheckSigFromStackECDSA => (3, 1),
+                | OpCheckSigFromStackECDSA
+                | OpWotsC => (3, 1),
                 OpSphincs => (4, 1),
                 OpTxVersion | OpTxInputCount | OpTxOutputCount | OpTxLockTime | OpTxSubnetId | OpTxGas | OpTxInputIndex
                 | OpTxPayloadLen => (0, 1),
